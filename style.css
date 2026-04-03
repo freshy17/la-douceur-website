@@ -429,7 +429,7 @@ section {
 
 /* ABOUT */
 #about {
-  display: flex;
+  display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 5rem;
   align-items: center;
@@ -482,7 +482,7 @@ section {
 }
 .about-values {
   display: grid;
-  grid-row-end: 1fr 1fr;
+  grid-template-columns: 1fr 1fr;
   gap: 1rem;
   margin-top: 2rem;
 }
@@ -505,6 +505,17 @@ section {
   font-size: 0.78rem;
   color: #9a7060;
   margin-top: 0.2rem;
+}
+
+@media (max-width: 768px) {
+  #about {
+    /* เหลือ 1 คอลัมน์ */
+    grid-template-columns: 1fr; 
+    gap: 2rem;
+  }
+  .about-text {
+    text-align: center;
+  }
 }
 
 /* REVIEW */
@@ -902,7 +913,8 @@ footer {
 
 .mobile-menu {
   position: fixed;
-  top: -100%; /* ซ่อนไว้ด้านบน */
+  /* ซ่อนไว้ด้านบน */
+  top: -100%; 
   left: 0;
   width: 100%;
   background: #f5ebe3;
@@ -914,7 +926,8 @@ footer {
 }
 /* ตอนเปิด */
 .mobile-menu.open {
-  top: 64px; /* ให้ลงมาพอดีกับ navbar */
+  /* ให้ลงมาพอดีกับ navbar */
+  top: 64px; 
 }
 .menu-header {
   display: flex;
